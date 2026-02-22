@@ -1,0 +1,10 @@
+port: 3000
+
+defaults:
+  runtime: process
+  agent: claude-code
+
+projects:
+  my-project:
+    repo: "flar30n/test"
+    path: /mnt/c/Users/Admin/Desktop/BC26~1/moders/agent_orchestrator/moders_project
